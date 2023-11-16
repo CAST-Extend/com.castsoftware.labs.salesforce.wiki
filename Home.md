@@ -185,7 +185,8 @@ This translates to the following in CAST Enlighten: 
 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
-
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/check.jpg)
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/check.jpg)
 
 <a name="rules"></a>
 # List of quality rules
