@@ -186,10 +186,13 @@ This translates to the following in CAST Enlighten: 
 <a name="graphical"></a>
 # Sample graphical view in Enlighten
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/check.jpg)
-![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/check.jpg)
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/checks.jpg)
 
 <a name="rules"></a>
 # List of quality rules
+
+![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/QR.jpg)
+
 | Rule ID       | Rule Name    |  
 | ----------------|:---------------|
 |2581102|Avoid initializers in abstract fields DARTFLUTTER|
