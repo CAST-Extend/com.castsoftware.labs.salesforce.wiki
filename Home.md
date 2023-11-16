@@ -135,7 +135,8 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 The following objects will be displayed in CAST Enlighten.
 |icon|Object ID   |Object Type   | Description |  
 | ---| ----------------|:----------------|:----------------|
-|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXPage.ico"> alt="APEXPage" width=32" height="32"> |2060007|APEXPage||
+|<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXPage.ico" alt="APEXPage" width="32" height="32"> |2060007|APEXPage||
+
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXPageButton.ico"> alt="APEXPageButton" width=32" height="32"> |2060008|APEXPageButton||
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXTrigger.ico"> alt="APEXTrigger" width=32" height="32"> |2060009|APEXTrigger||
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXClass.ico"> alt="APEXClass" width=32" height="32"> |2060010|APEXClass||
