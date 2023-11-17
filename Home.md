@@ -193,6 +193,9 @@ This translates to the following in CAST Enlighten: 
 
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/QR.jpg)
 
+
+
+
 | Rule ID       | Rule Name    |  
 | ----------------|:---------------|
 |2059202|Avoid undocumented Classes, methods, or properties that are public or global  (APEX)|
