@@ -195,7 +195,84 @@ This translates to the following in CAST Enlighten: 
 
 | Rule ID       | Rule Name    |  
 | ----------------|:---------------|
-|2581102|Avoid initializers in abstract fields DARTFLUTTER|
+|2059202|Avoid undocumented Classes, methods, or properties that are public or global  (APEX)|
+|2059204|Avoid large classes - too many lines of code  (APEX)|
+|2059206|Avoid Artifacts with too many parameters  (APEX)|
+|2059208|Avoid large classes - too many public methods or attributes  (APEX)|
+|2059210|Avoid large constructors - too many lines of code  (APEX)|
+|2059212|Avoid large methods - too many lines of code  (APEX)|
+|2059214|Avoid large types - too many lines of code  (APEX)|
+|2059216|Avoid Artifacts with High Cyclomatic Complexity  (APEX)|
+|2059218|Avoid large classes - too many fields  (APEX)|
+|2059220|Avoid Artifacts with High Depth of Code - if..else statements  (APEX)|
+|2059222|Avoid artifacts with high complexity (APEX)|
+|2059224|Avoid SOQL queries inside loops  (APEX)|
+|2059226|Avoid SOSL queries inside loops  (APEX)|
+|2059228|Avoid DML Statements inside loops  (APEX)|
+|2059230|Avoid directly accessing Trigger.old and Trigger.new  (APEX)|
+|2059232|Avoid logic in triggers  (APEX)|
+|2059234|Avoid using global modifier  (APEX)|
+|2059236|Avoid non-existing annotations  (APEX)|
+|2059238|Avoid hardcoding IDs  (APEX)|
+|2059240|Class naming convention - case control  (APEX)|
+|2059242|Methods naming convention - case control  (APEX)|
+|2059244|Avoid Classes containing non-constructor methods with the same name as the class  (APEX)|
+|2059246|Variables naming convention - case control  (APEX)|
+|2059248|Apex unit test classes should have at least one System.assert() or assertEquals() or AssertNotEquals() call  (APEX)|
+|2059250|Avoid using @isTest(seeAllData=true) in Apex unit tests  (APEX)|
+|2059252|Avoid Apex classes that not declare a sharing model if DML or SOQL is used  (APEX)|
+|2059254|Avoid Apex callouts not using encrypted communication channels  (APEX)|
+|2059256|Avoid making DML operations in Apex class constructor/init method  (APEX)|
+|2059258|Avoid Apex classes that redirect unsafely to a known location  (APEX)|
+|2059260|Avoid Apex classes to be prone to SOQL Injection - escaping variables (CWE-89) (APEX)|
+|2059262|Avoid Apex classes to be prone to XSS - escaping Strings (OWASP REF-584) (APEX)|
+|2059264|Avoid Apex classes to be prone to XSS - escaping addError strings  (APEX)|
+|2059266|Apex Crypto should use random IV/key  (APEX)|
+|2059268|Validate CRUD permission before SOQL/DML operation  (APEX)|
+|2059270|Avoid calling potentially dangerous method  (APEX)|
+|2059272|Avoid hardcoded credentials  (APEX)|
+|2059274|Avoid using if statements without curly braces  (APEX)|
+|2059276|Avoid using while statements without curly braces  (APEX)|
+|2059278|Avoid using if...else statements without curly braces  (APEX)|
+|2059280|Avoid using for statements without curly braces  (APEX)|
+|2059282|Avoid empty catch blocks  (APEX)|
+|2059284|Avoid empty if statements  (APEX)|
+|2059286|Avoid empty while statements  (APEX)|
+|2059288|Avoid empty try or finally blocks  (APEX)|
+|2059290|Avoid empty block statements  (APEX)|
+|2059292|Use at most one statement per line  (APEX)|
+|2059294|Test assert statement should make use of the message parameter  (APEX)|
+|2059296|Test methods should have @isTest annotation  (APEX)|
+|2059298|Specify logging level for debbugging (APEX)|
+|2059300|Field declarations should be located before method declarations within a class (APEX)|
+|2059302|Avoid calling VF action upon page load  (VF)|
+|2059304|Avoid unescaped user controlled content in EL  (VF)|
+|2059306|Avoid wrong encoding for styletags in Visualforce pages (VF)|
+|2059308|Avoid wrong naming conventions for field declarations (APEX)|
+|2059310|Avoid wrong naming conventions for parameters of methods declarations (APEX)|
+|2059312|Avoid wrong naming conventions for local variables declarations (APEX)|
+|2059314|Avoid wrong naming convention for properties declarations (APEX)|
+|2059316|Avoid methods with high cognitive complexity (APEX)|
+|2059318|Avoid access to private or protected Apex getters from Aura and Lightning Web Component (APEX)|
+|2059320|Both public Boolean equals(Object obj) and public Integer hashCode() should be either overriden, or both not. (APEX)|
+|2059322|Avoid test methods not residing in test classes (APEX)|
+|2059324|Avoid debug statements when not necessary (APEX)|
+|2059326|Avoid lazy loading DescribeSObjectResult on picklist fields (APEX)|
+|2059328|Avoid operations in loops that may violate governor limits (APEX)|
+|2059402|Avoid using hard-coded IP address   (APEX)|
+|2059404|Avoid defining multiple triggers on the same database object  (APEX)|
+|2059406|Avoid calling @Future methods inside loops  (APEX)|
+|2059408|Avoid reassigning value to method parameters  (APEX)|
+|2059410|Avoid autocomplete on input elements of type password  (VF)|
+|2059412|Avoid using SOQL queries without  LIMIT or WHERE clause  (APEX)|
+|2059414|Avoid calling sizeof in a SOQL statement  (APEX)|
+|2059416|Avoid catching an exception of type Exception, RuntimeException, or NullPointerException  (APEX)|
+|2059418|Avoid assigning null to a variable outside of its declaration  (APEX)|
+|2059420|Avoid calling sendEmail in loops  (APEX)|
+|2059422|Avoid using too low ActionPoller frequency values  (VF)|
+|2059424|Avoid using formulas in SOQL WHERE clauses  (APEX)|
+|2059426|Never exit a finally block with a return  (APEX)|
+
 
 
 <a name="knownIssues"></a>
