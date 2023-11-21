@@ -159,28 +159,30 @@ This translates to the following in CAST Enlighten: 
 # List of links between custom objects
 | link type       | Caller type    | Callee type     | Comment                                                         | 
 | ----------------|:---------------|:----------------|:----------------------------------------------------------------|
-|includeLink      |SourceFile	   |DARTFLUTTERClass| 																   |   
-|  		          |          	   |DARTFLUTTERAbstractClass| |   
-|  		          |          	   |DARTFLUTTERMethodFunction| |   
-|  		          |          	   |DARTFLUTTERVariable| |   
-|  		          |          	   |DARTFLUTTERUntVariable| |   
-|  		          |          	   |DARTFLUTTERUntMethodFunction| |   
-|inheritExtendLink|DARTFLUTTERClass|DARTFLUTTERClass| |   
-|  		          |          |DARTFLUTTERAbstractClass| |   
-|accessLink|DARTFLUTTERMethodFunction|DARTFLUTTERClass| |   
-|  		   |DARTFLUTTERUntMethodFunction          |DARTFLUTTERAbstractClass| |   
-|callLink|DARTFLUTTERClass|DARTFLUTTERClass|Some searches to super calls and deep references from |
-|  		          |          	   ||methods to their children variables are suppressed to  |
-|  		          |          	   ||improve performances. They can be reactivated by means of  |
-|  		          |          	   ||flags in Python sources.|   
-|  		 |DARTFLUTTERAbstractClass|DARTFLUTTERMethodFunction||   
-|  		 |DARTFLUTTERMethodFunction|DARTFLUTTERVariable||   
-|  		 |DARTFLUTTERUntMethodFunction|DARTFLUTTERUntVariable||   
-|  		 |DARTFLUTTERWidget|DARTFLUTTERUntMethodFunction| |   
-|  		 |DARTFLUTTERLambda|| |   
+|callLink​|APEX Class​|APEX Method, APEX Property, APEX Class​|
+|callLink​|APEX Interface​|APEX Method, APEX Property, APEX Class​|
+|callLink​|APEX Method​|APEX Method, APEX Property, APEX Class​|
+|inheritExtendLink​|APEX Class​|APEX Class, APEX Interface​|
+|accessLink​|APEX Method​|APEX Class​|
+|accessLink​|APEX Interface​|APEX Class​|
+|accessLink​|APEX Class​|APEX Class​|
+|callPerformLink​|APEX Class​|APEX Property, APEX SOQL/SOSL CRUD Operation, APEX Class​|
+|callPerformLink​|APEX Interface|APEX Property, APEX SOQL/SOSL CRUD Operation, APEX Class​|
+|callPerformLink​|APEX Method​|APEX Property, APEX SOQL/SOSL CRUD Operation, APEX Class​|
+|callLink​|APEX Page​|APEXPageControllerLink, APEXPageStandardControllerLink​|
+|callLink​|APEX Button​|APEX Method​|Methods of parent page controller class​|
+|callLink​|APEXPageControllerLink​|APEX Method​|Methods of parent page controller class, if there is no corresponding button​|
+|callLink​|APEXPageStandardControllerLink​|APEX Method​|Methods of parent page controller class, if there is no corresponding button​|
+|callLink​|APEX Component​|APEX Method, APEX Property, APEX Class, APEX SOQL/SOSL CRUD Operation​|
+​
+
 
 <a name="linksother"></a>
 # List of links with other  objects
+| link type       | Caller type    | Callee type     | Comment                                                         | 
+| ----------------|:---------------|:----------------|:----------------------------------------------------------------|
+|callLink​|APEXTriggerConditionLink​|SQL Table​|
+|callLink​|APEX SOQL/SOSL CRUD Operation​|SQL Table​|
 
 
 <a name="graphical"></a>
