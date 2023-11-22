@@ -101,11 +101,16 @@ Simply right click the "combined group" schema and then select Manage Extensions
 ## Source preparation and analysis configuration instructions
 
 The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
-The source code for Dart  need to be delivered with the following file extensions:
+The source code for Salesforce  need to be delivered with the following file extensions:
 
 |Source Code Type                   | Required Extension |  Mandatory/Optional | Comments   |
 | --------------------------------- | ----------------- |  ------------------ | -------------   |
-| DART Source files           | *.dart   | Mandatory   | N/A   |
+| Salesforce class files           | *.cls   | Mandatory   | N/A   |
+| Apex Trigger files           | *.trigger   | Mandatory   | N/A   |
+| Salesforce Page files           | *.page   | Mandatory   | N/A   |
+| Salesforce component event files           | *.cmp   | Mandatory   | N/A   |
+| Salesforce component configuration files           | *.configuration   | Mandatory   | N/A   |
+
 
 
 
@@ -295,3 +300,4 @@ This translates to the following in CAST Enlighten: 
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
