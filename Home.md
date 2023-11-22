@@ -117,7 +117,7 @@ The source code for Salesforce  need to be delivered with the following file ex
 <a name="analysis"></a>
 ## Analysis processing
 
-Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting DART from the technology list.
+Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Salesforce from the technology list.
 
 
 
