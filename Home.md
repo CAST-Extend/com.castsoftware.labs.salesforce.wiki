@@ -19,7 +19,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
    - [List of links with other objects](#linksother)
-   - [Sample graphical view in Enlighten](#graphical)
+   - [Sample graphical view in CAST Imaging](#graphical)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
@@ -136,6 +136,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 # What results can you expect?
 
 The following objects will be displayed in CAST Enlighten.
+
 |icon|Object ID   |Object Type   | Description |  
 | ---| ----------------|:----------------|:----------------|
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXPage.ico" alt="APEXPage" width="32" height="32"> |2060007|APEXPage||
@@ -155,8 +156,6 @@ The following objects will be displayed in CAST Enlighten.
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXComponent.ico" alt="APEXComponent" width="32" height="32"> |2060029|APEXComponent||
 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/APEXPageStandardControllerLink.ico" alt="APEXPageStandardControllerLink" width="32" height="32"> |2060030|APEXPageStandardControllerLink||
 
-
-This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
 # List of links between custom objects
@@ -189,7 +188,7 @@ This translates to the following in CAST Enlighten: 
 
 
 <a name="graphical"></a>
-# Sample graphical view in Enlighten
+# Sample views in CAST Imaging
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/check.jpg)
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/checks.jpg)
 
@@ -282,7 +281,6 @@ This translates to the following in CAST Enlighten: 
 |2059426|Never exit a finally block with a return  (APEX)|
 
 
-
 <a name="knownIssues"></a>
 # Known issues
 
@@ -291,11 +289,16 @@ This translates to the following in CAST Enlighten: 
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- none
+- Current link resolution and object modelisation does not allow usage of KD    
+- There is no specific configuration (layears, icons) for CAST Imaging   
+
 
 <a name="rn"></a>
 # Release Notes
 
+## Version 1.0.x Release Notes
+* Initial version created and used by CAST customers for quality use cases   
+
 ## Version 1.0.0 Release Notes
-* Initial version created by Cast Labs Community.
+* Initial version repackaged by Cast Labs Community   
 
