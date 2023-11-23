@@ -181,10 +181,10 @@ The following objects will be displayed in CAST Enlighten.
 
 <a name="linksother"></a>
 # List of links with other  objects
-| link type       | Caller type    | Callee type     | Comment                                                         | 
-| ----------------|:---------------|:----------------|:----------------------------------------------------------------|
-|callLink​|APEXTriggerConditionLink​|SQL Table​|
-|callLink​|APEX SOQL/SOSL CRUD Operation​|SQL Table​|
+| link type       | Caller type                 | Callee type     | Comment                  | 
+| ----------------|:----------------------------|:----------------|:-------------------------|
+|callLink​         |APEXTriggerConditionLink​     |SQL Table        ​|                          |
+|callLink         ​|APEX SOQL/SOSL CRUD Operation​|SQL Table        ​|                          |
 
 
 <a name="graphical"></a>
@@ -290,14 +290,15 @@ The following objects will be displayed in CAST Enlighten.
 # Limitations and potential enhancements
 
 - Current link resolution and object modelisation does not allow usage of KD    
-- There is no specific configuration (layears, icons) for CAST Imaging   
+- There is no specific configuration (layers, icons) for CAST Imaging   
+- Report Generator security templates are not comapatible (as the APEX custom rules are not managed by Quality Standard Mapping)   
 
 
 <a name="rn"></a>
 # Release Notes
 
-## Version 1.0.x Release Notes
-* Initial version created and used by CAST customers for quality use cases   
+## Version 1.0.x Release Notes (since 2018)
+* Initial version created by CAST Italy and used by CAST customers for quality use cases   
 
 ## Version 1.0.0 Release Notes
 * Initial version repackaged by Cast Labs Community   
