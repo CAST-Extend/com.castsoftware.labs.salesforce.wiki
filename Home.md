@@ -104,31 +104,29 @@ The following points indicate how to extract source code, give instructions for 
 The source code for Salesforce  need to be delivered with the following file extensions:
 
 |Source Code Type                   | Required Extension |  Mandatory/Optional | Comments   |
-| --------------------------------- | ----------------- |  ------------------ | -------------   |
-| Salesforce class files           | *.cls   | Mandatory   | N/A   |
-| Apex Trigger files           | *.trigger   | Mandatory   | N/A   |
-| Salesforce Page files           | *.page   | Mandatory   | N/A   |
-| Salesforce component event files           | *.cmp   | Mandatory   | N/A   |
-| Salesforce component configuration files           | *.configuration   | Mandatory   | N/A   |
-
-
+| --------------------------------- | ------------------ |  ------------------ | -------------   |
+| Apex class files                  | *.cls              | Mandatory           | N/A   |
+| Apex Trigger files                | *.trigger          | Mandatory           | N/A   |
+| Visualforce Page files            | *.page             | Mandatory           | N/A   |
+| Aura Component files              | *.cmp              | Mandatory           | N/A   |
+| Lightning Web Component files     | *.component        | Mandatory           | N/A   |
 
 
 <a name="analysis"></a>
 ## Analysis processing
 
+### From CAST Management Studio   
 Analyze your delivered application source code in the CAST Management Studio using a User Defined UA Job by Selecting Salesforce from the technology list.
 
 
-
-Add the following lines in the code-scanner-config.xml file and restart console services.
+### From Imaging Console   
+Add the following lines in the code-scanner-config.xml file and restart Console services.
 
         <discoverer extensionId="com.castsoftware.labs.salesforce" dmtId="salesforcefilediscoverer"
 
                     fileExtensions=".cls;.CLS;.trigger;.TRIGGER;.page;.PAGE;.cmp;.CMP;.component;.COMPONENT;" label="Salesforce Files"/>
 
 <a name="checks"></a>
-
 ## Checks to be performed upon analysis
 
 Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten
