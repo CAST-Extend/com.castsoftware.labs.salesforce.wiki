@@ -185,6 +185,10 @@ The following objects will be displayed in CAST Enlighten.
 | ----------------|:----------------------------|:----------------|:-------------------------|
 |callLink​         |APEXTriggerConditionLink​     |SQL Table        ​|                          |
 |callLink         ​|APEX SOQL/SOSL CRUD Operation​|SQL Table        ​|                          |
+|useSelectLink|APEXUseSelectLink|SQL Table||
+|useInsertLink|APEXUseInsertLink|SQL Table||
+|useUpdateLink|APEXUseUpdateLink|SQL Table||
+|useUpdateLink|APEXUseDeleteLink|SQL Table||
 
 
 <a name="graphical"></a>
