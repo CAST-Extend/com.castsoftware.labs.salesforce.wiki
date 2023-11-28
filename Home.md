@@ -20,7 +20,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of links between custom objects](#links)
    - [List of links with other objects](#linksother)
    - [Sample graphical view in CAST Imaging](#graphical)
-   - [List of quality rules](#rules)
+   - [Quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -120,7 +120,7 @@ Analyze your delivered application source code in the CAST Management Studio usi
 
 
 ### From Imaging Console   
-Add the following lines in the code-scanner-config.xml file and restart Console services.
+Add the following lines in the `code-scanner-config.xml` file and restart Console services.
 
         <discoverer extensionId="com.castsoftware.labs.salesforce" dmtId="salesforcefilediscoverer"
 
@@ -135,6 +135,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
+<a name="objects"></a>
 The following objects will be displayed in CAST Enlighten.
 
 |icon|Object ID   |Object Type   | Description |  
@@ -185,10 +186,10 @@ The following objects will be displayed in CAST Enlighten.
 | ----------------|:----------------------------|:----------------|:-------------------------|
 |callLink​         |APEXTriggerConditionLink​     |SQL Table        ​|                          |
 |callLink         ​|APEX SOQL/SOSL CRUD Operation​|SQL Table        ​|                          |
-|useSelectLink|APEXUseSelectLink|SQL Table||
-|useInsertLink|APEXUseInsertLink|SQL Table||
-|useUpdateLink|APEXUseUpdateLink|SQL Table||
-|useUpdateLink|APEXUseDeleteLink|SQL Table||
+|useSelectLink    |APEXUseSelectLink            |SQL Table        |                          |
+|useInsertLink    |APEXUseInsertLink            |SQL Table        |                          |
+|useUpdateLink    |APEXUseUpdateLink            |SQL Table        |                          |
+|useUpdateLink    |APEXUseDeleteLink            |SQL Table        |                          |
 
 
 <a name="graphical"></a>
@@ -197,13 +198,12 @@ The following objects will be displayed in CAST Enlighten.
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/checks.jpg)
 
 <a name="rules"></a>
-# List of quality rules
+# Quality rules
 
+## Sample violation in CAST Engineering Dashboard
 ![Supported](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.salesforce/main/QR.jpg)
 
-
-
-
+## List of APEX quality rules by id
 | Rule ID       | Rule Name    |  
 | ----------------|:---------------|
 |2059202|Avoid undocumented Classes, methods, or properties that are public or global  (APEX)|
@@ -293,9 +293,9 @@ The following objects will be displayed in CAST Enlighten.
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- Current link resolution and object modelisation does not allow usage of KD    
+- Current link resolution and object modelisation does allow usage of KD use case with some limitations due to incomplete type resolution   
 - There is no specific configuration (layers, icons) for CAST Imaging   
-- Report Generator security templates are not comapatible (as the APEX custom rules are not managed by Quality Standard Mapping)   
+- Report Generator security templates are not compatible (as the APEX custom rules are not managed by Quality Standard Mapping, this weekly extension being focused on standard quality rules)   
 
 
 <a name="rn"></a>
