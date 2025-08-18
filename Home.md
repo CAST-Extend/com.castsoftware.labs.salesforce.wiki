@@ -307,3 +307,5 @@ The following objects will be displayed in CAST Enlighten.
 ## Version 1.0.0 Release Notes
 * Initial version repackaged by Cast Labs Community   
 
+## Version 1.0.1 Release Notes
+* mapping of rules on ISO 5055  
